@@ -57,7 +57,7 @@ Or switch models inside the interface using:
 ```Plaintext
 /model granite-direct:latest
 ```
-🧪 Test Cases & Prompts
+### 🧪 Test Cases & Prompts
 Once your environment is running, try pasting these prompts to test the tool's coding, system-reading, and file-writing capabilities.
 
 Test 1: Python Script Generation
